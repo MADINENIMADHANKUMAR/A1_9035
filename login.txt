@@ -1,1 +1,3 @@
-User authentication using username and password.
+Login Feature
+User authentication using email address or mobile number.
+Added password reset functionality.

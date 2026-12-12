@@ -1,0 +1,2 @@
+Payment Feature
+Supports UPI, Credit Card and Debit Card payments.

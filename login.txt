@@ -1,2 +1,1 @@
-Login Feature
 User authentication using username and password.

@@ -1,2 +1,3 @@
 Login Feature
 User authentication using username and password.
+Added password reset functionality.

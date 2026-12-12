@@ -1,0 +1,2 @@
+Shopping Cart Feature
+Users can add and remove products from the cart.
